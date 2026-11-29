@@ -1,0 +1,2085 @@
+CELL 0 OUTPUT 0
+Python: /home/student/deepfake_env/bin/python
+Pandas: 3.0.6
+PyTorch: 2.14.1+cu130
+
+
+CELL 1 OUTPUT 0
+PyTorch: 2.14.1+cu130
+Torchvision: 0.29.1+cu130
+CUDA available: False
+Running on CPU
+
+
+CELL 2 OUTPUT 0
+Dataset exists: True
+
+Contents:
+['train', 'valid']
+
+Train:
+['real', 'fake']
+
+Valid:
+['real', 'fake']
+
+
+CELL 3 OUTPUT 0
+train/fake: 3500 images
+train/real: 3500 images
+valid/fake: 1500 images
+valid/real: 1500 images
+
+
+CELL 4 OUTPUT 0
+Class mapping: {'fake': 0, 'real': 1}
+Train images: 7000
+Test images: 3000
+
+
+CELL 5 OUTPUT 0
+Training: 5950
+Validation: 1050
+Test: 3000
+
+
+CELL 6 OUTPUT 0
+Downloading: "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth" to /home/student/.cache/torch/hub/checkpoints/mobilenet_v3_small-047dcff4.pth
+
+
+CELL 6 OUTPUT 1
+100%|█████████████████████████████████████| 9.83M/9.83M [00:00<00:00, 59.7MB/s]
+
+CELL 6 OUTPUT 2
+Device: cpu
+MobileNetV3-Small ready.
+
+
+CELL 6 OUTPUT 3
+
+
+
+CELL 7 OUTPUT 0
+Epoch 1/5:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 7 OUTPUT 1
+Epoch 1: Loss=0.5505, Accuracy=0.7247
+
+
+CELL 7 OUTPUT 2
+Epoch 2/5:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 7 OUTPUT 3
+Epoch 2: Loss=0.4890, Accuracy=0.7620
+
+
+CELL 7 OUTPUT 4
+Epoch 3/5:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 7 OUTPUT 5
+Epoch 3: Loss=0.4612, Accuracy=0.7820
+
+
+CELL 7 OUTPUT 6
+Epoch 4/5:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 7 OUTPUT 7
+Epoch 4: Loss=0.4411, Accuracy=0.7936
+
+
+CELL 7 OUTPUT 8
+Epoch 5/5:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 7 OUTPUT 9
+Epoch 5: Loss=0.4010, Accuracy=0.8118
+
+
+CELL 8 OUTPUT 0
+Fresh MobileNetV3-Small loaded.
+Device: cpu
+
+
+CELL 10 OUTPUT 0
+Epoch 1/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 1
+Epoch 1/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 2
+
+Epoch 1/10 (1.00 min)
+Train Loss: 0.5523 | Train Acc: 0.7084
+Val Loss: 0.4643 | Val Acc: 0.7867
+✓ New best model saved
+
+
+CELL 10 OUTPUT 3
+Epoch 2/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 4
+Epoch 2/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 5
+
+Epoch 2/10 (0.86 min)
+Train Loss: 0.4971 | Train Acc: 0.7625
+Val Loss: 0.4517 | Val Acc: 0.7810
+
+
+CELL 10 OUTPUT 6
+Epoch 3/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 7
+Epoch 3/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 8
+
+Epoch 3/10 (0.86 min)
+Train Loss: 0.4691 | Train Acc: 0.7761
+Val Loss: 0.5670 | Val Acc: 0.7143
+
+
+CELL 10 OUTPUT 9
+Epoch 4/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 10
+Epoch 4/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 11
+
+Epoch 4/10 (0.86 min)
+Train Loss: 0.4376 | Train Acc: 0.7929
+Val Loss: 0.4106 | Val Acc: 0.8105
+✓ New best model saved
+
+
+CELL 10 OUTPUT 12
+Epoch 5/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 13
+Epoch 5/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 14
+
+Epoch 5/10 (0.86 min)
+Train Loss: 0.4192 | Train Acc: 0.8029
+Val Loss: 0.4114 | Val Acc: 0.8086
+
+
+CELL 10 OUTPUT 15
+Epoch 6/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 16
+Epoch 6/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 17
+
+Epoch 6/10 (0.92 min)
+Train Loss: 0.3947 | Train Acc: 0.8212
+Val Loss: 0.4053 | Val Acc: 0.8076
+
+
+CELL 10 OUTPUT 18
+Epoch 7/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 19
+Epoch 7/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 20
+
+Epoch 7/10 (0.93 min)
+Train Loss: 0.3845 | Train Acc: 0.8230
+Val Loss: 0.3798 | Val Acc: 0.8210
+✓ New best model saved
+
+
+CELL 10 OUTPUT 21
+Epoch 8/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 22
+Epoch 8/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 23
+
+Epoch 8/10 (0.96 min)
+Train Loss: 0.3675 | Train Acc: 0.8378
+Val Loss: 0.4062 | Val Acc: 0.8133
+
+
+CELL 10 OUTPUT 24
+Epoch 9/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 25
+Epoch 9/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 26
+
+Epoch 9/10 (0.97 min)
+Train Loss: 0.3702 | Train Acc: 0.8323
+Val Loss: 0.3717 | Val Acc: 0.8352
+✓ New best model saved
+
+
+CELL 10 OUTPUT 27
+Epoch 10/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 28
+Epoch 10/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 10 OUTPUT 29
+
+Epoch 10/10 (1.01 min)
+Train Loss: 0.3704 | Train Acc: 0.8371
+Val Loss: 0.3907 | Val Acc: 0.8267
+
+Best validation accuracy: 0.8352
+
+
+CELL 11 OUTPUT 0
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to /home/student/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+
+
+CELL 11 OUTPUT 1
+100%|█████████████████████████████████████| 44.7M/44.7M [00:00<00:00, 80.5MB/s]
+
+
+CELL 11 OUTPUT 2
+Fresh ResNet18 ready.
+Device: cpu
+
+
+CELL 12 OUTPUT 0
+Epoch 1/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 12 OUTPUT 1
+Epoch 1/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 12 OUTPUT 2
+
+Epoch 1/10 (2.94 min)
+Train Loss: 0.6128 | Train Acc: 0.6571
+Val Loss: 0.5570 | Val Acc: 0.7171
+✓ New best model saved
+
+
+CELL 12 OUTPUT 3
+Epoch 2/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 12 OUTPUT 4
+Epoch 2/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 12 OUTPUT 5
+
+Epoch 2/10 (3.06 min)
+Train Loss: 0.5372 | Train Acc: 0.7360
+Val Loss: 0.5313 | Val Acc: 0.7438
+✓ New best model saved
+
+
+CELL 12 OUTPUT 6
+Epoch 3/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 12 OUTPUT 7
+Epoch 3/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 12 OUTPUT 8
+
+Epoch 3/10 (3.01 min)
+Train Loss: 0.5253 | Train Acc: 0.7454
+Val Loss: 0.5685 | Val Acc: 0.7133
+
+
+CELL 12 OUTPUT 9
+Epoch 4/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 12 OUTPUT 10
+Epoch 4/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 12 OUTPUT 11
+
+Epoch 4/10 (3.05 min)
+Train Loss: 0.5093 | Train Acc: 0.7566
+Val Loss: 0.5100 | Val Acc: 0.7533
+✓ New best model saved
+
+
+CELL 12 OUTPUT 12
+Epoch 5/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 12 OUTPUT 13
+Epoch 5/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 12 OUTPUT 14
+
+Epoch 5/10 (2.96 min)
+Train Loss: 0.5035 | Train Acc: 0.7608
+Val Loss: 0.5271 | Val Acc: 0.7314
+
+
+CELL 12 OUTPUT 15
+Epoch 6/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 12 OUTPUT 16
+Epoch 6/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 12 OUTPUT 17
+
+Epoch 6/10 (2.99 min)
+Train Loss: 0.5027 | Train Acc: 0.7514
+Val Loss: 0.5368 | Val Acc: 0.7448
+
+
+CELL 12 OUTPUT 18
+Epoch 7/10 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 12 OUTPUT 19
+Epoch 7/10 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 12 OUTPUT 20
+
+Epoch 7/10 (2.96 min)
+Train Loss: 0.4913 | Train Acc: 0.7642
+Val Loss: 0.4985 | Val Acc: 0.7486
+
+Early stopping triggered.
+
+Best validation accuracy: 0.7533
+
+
+CELL 14 OUTPUT 0
+Testing:   0%|          | 0/94 [00:00<?, ?it/s]
+
+CELL 14 OUTPUT 1
+Testing:   0%|          | 0/94 [00:00<?, ?it/s]
+
+CELL 16 OUTPUT 0
+                   Accuracy  Precision  Recall  F1-Score  ROC-AUC
+MobileNetV3-Small    0.8217     0.8631  0.7647    0.8109   0.9117
+ResNet18             0.7687     0.7669  0.7720    0.7694   0.8404
+
+
+CELL 17 OUTPUT 0
+========== MobileNetV3-Small ==========
+
+              precision    recall  f1-score   support
+
+        Real     0.7887    0.8787    0.8313      1500
+        Fake     0.8631    0.7647    0.8109      1500
+
+    accuracy                         0.8217      3000
+   macro avg     0.8259    0.8217    0.8211      3000
+weighted avg     0.8259    0.8217    0.8211      3000
+
+
+========== ResNet18 ==========
+
+              precision    recall  f1-score   support
+
+        Real     0.7705    0.7653    0.7679      1500
+        Fake     0.7669    0.7720    0.7694      1500
+
+    accuracy                         0.7687      3000
+   macro avg     0.7687    0.7687    0.7687      3000
+weighted avg     0.7687    0.7687    0.7687      3000
+
+
+
+CELL 18 OUTPUT 0
+<Figure size 500x500 with 2 Axes>
+
+CELL 18 OUTPUT 1
+<Figure size 500x500 with 2 Axes>
+
+CELL 19 OUTPUT 0
+<Figure size 800x600 with 1 Axes>
+
+CELL 20 OUTPUT 0
+                   Parameters  Test Inference Time (s)  Images/sec
+MobileNetV3-Small     1518881                16.844543  178.099220
+ResNet18             11177025                66.581617   45.057482
+
+
+CELL 21 OUTPUT 0
+MobileNet fine-tuning layers enabled.
+
+
+CELL 22 OUTPUT 0
+Epoch 1/5 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 22 OUTPUT 1
+Epoch 1/5 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 22 OUTPUT 2
+
+Epoch 1/5 (1.10 min)
+Train Loss: 0.3535 | Train Acc: 0.8469
+Val Loss: 0.3717 | Val Acc: 0.8305
+✓ New best model saved
+
+
+CELL 22 OUTPUT 3
+Epoch 2/5 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 22 OUTPUT 4
+Epoch 2/5 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 22 OUTPUT 5
+
+Epoch 2/5 (1.04 min)
+Train Loss: 0.3437 | Train Acc: 0.8526
+Val Loss: 0.3706 | Val Acc: 0.8371
+✓ New best model saved
+
+
+CELL 22 OUTPUT 6
+Epoch 3/5 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 22 OUTPUT 7
+Epoch 3/5 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 22 OUTPUT 8
+
+Epoch 3/5 (1.02 min)
+Train Loss: 0.3254 | Train Acc: 0.8674
+Val Loss: 0.3552 | Val Acc: 0.8362
+
+
+CELL 22 OUTPUT 9
+Epoch 4/5 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 22 OUTPUT 10
+Epoch 4/5 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 22 OUTPUT 11
+
+Epoch 4/5 (1.06 min)
+Train Loss: 0.3205 | Train Acc: 0.8649
+Val Loss: 0.3624 | Val Acc: 0.8295
+
+Early stopping triggered.
+
+Best validation accuracy: 0.8371
+
+
+CELL 23 OUTPUT 0
+ResNet18 fine-tuning layers enabled.
+
+
+CELL 24 OUTPUT 0
+Epoch 1/2 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 24 OUTPUT 1
+Epoch 1/2 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 24 OUTPUT 2
+
+Epoch 1/2 (3.58 min)
+Train Loss: 0.4203 | Train Acc: 0.8089
+Val Loss: 0.4190 | Val Acc: 0.8124
+✓ New best model saved
+
+
+CELL 24 OUTPUT 3
+Epoch 2/2 Train:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 24 OUTPUT 4
+Epoch 2/2 Val:   0%|          | 0/33 [00:00<?, ?it/s]
+
+CELL 24 OUTPUT 5
+
+Epoch 2/2 (3.68 min)
+Train Loss: 0.3680 | Train Acc: 0.8375
+Val Loss: 0.3957 | Val Acc: 0.8171
+✓ New best model saved
+
+Best validation accuracy: 0.8171
+
+
+CELL 25 OUTPUT 0
+Testing:   0%|          | 0/94 [00:00<?, ?it/s]
+
+CELL 25 OUTPUT 1
+Testing:   0%|          | 0/94 [00:00<?, ?it/s]
+
+CELL 26 OUTPUT 0
+                   Accuracy  Precision  Recall  F1-Score  ROC-AUC
+MobileNetV3-Small    0.8313     0.8045  0.8753    0.8384   0.9173
+ResNet18             0.8387     0.8307  0.8507    0.8406   0.9198
+
+
+CELL 27 OUTPUT 0
+Saved: final_model_results.csv
+
+
+CELL 28 OUTPUT 0
+MobileNetV3-Small after fine-tuning:
+{'Accuracy': 0.8313333333333334, 'Precision': 0.8045343137254902, 'Recall': 0.8753333333333333, 'F1-Score': 0.8384418901660281, 'ROC-AUC': 0.9172986666666667}
+
+ResNet18 after fine-tuning:
+{'Accuracy': 0.8386666666666667, 'Precision': 0.8307291666666666, 'Recall': 0.8506666666666667, 'F1-Score': 0.8405797101449275, 'ROC-AUC': 0.9198453333333334}
+
+
+CELL 29 OUTPUT 0
+Testing:   0%|          | 0/94 [00:00<?, ?it/s]
+
+CELL 29 OUTPUT 1
+Testing:   0%|          | 0/94 [00:00<?, ?it/s]
+
+CELL 29 OUTPUT 2
+                   Accuracy  Precision  Recall  F1-Score  ROC-AUC
+MobileNetV3-Small    0.8313     0.8045  0.8753    0.8384   0.9173
+ResNet18             0.8387     0.8307  0.8507    0.8406   0.9198
+
+
+CELL 30 OUTPUT 0
+<Figure size 500x500 with 2 Axes>
+
+CELL 30 OUTPUT 1
+<Figure size 500x500 with 2 Axes>
+
+CELL 31 OUTPUT 0
+<Figure size 800x600 with 1 Axes>
+
+CELL 32 OUTPUT 0
+                   Parameters  Inference Time (seconds)  Images per Second
+MobileNetV3-Small     1518881                     16.28             184.23
+ResNet18             11177025                     72.59              41.33
+
+
+CELL 34 OUTPUT 0
+Test images: 3000
+Class mapping: {'fake': 0, 'real': 1}
+
+
+CELL 36 OUTPUT 0
+get_metrics() restored successfully!
+
+
+CELL 37 OUTPUT 0
+MobileNetV3-Small | JPEG=90:   0%|          | 0/3000 [00:00<?, ?it/s]
+
+CELL 37 OUTPUT 1
+ResNet18 | JPEG=90:   0%|          | 0/3000 [00:00<?, ?it/s]
+
+CELL 37 OUTPUT 2
+MobileNetV3-Small | JPEG=70:   0%|          | 0/3000 [00:00<?, ?it/s]
+
+CELL 37 OUTPUT 3
+ResNet18 | JPEG=70:   0%|          | 0/3000 [00:00<?, ?it/s]
+
+CELL 37 OUTPUT 4
+MobileNetV3-Small | JPEG=50:   0%|          | 0/3000 [00:00<?, ?it/s]
+
+CELL 37 OUTPUT 5
+ResNet18 | JPEG=50:   0%|          | 0/3000 [00:00<?, ?it/s]
+
+CELL 37 OUTPUT 6
+MobileNetV3-Small | JPEG=30:   0%|          | 0/3000 [00:00<?, ?it/s]
+
+CELL 37 OUTPUT 7
+ResNet18 | JPEG=30:   0%|          | 0/3000 [00:00<?, ?it/s]
+
+CELL 37 OUTPUT 8
+JPEG evaluation completed and saved!
+
+
+CELL 40 OUTPUT 0
+Saved robustness results: 8
+
+
+CELL 40 OUTPUT 1
+               Model Corruption  Severity  Accuracy  Precision    Recall  \
+0  MobileNetV3-Small       JPEG        90  0.822000   0.787500  0.882000   
+1           ResNet18       JPEG        90  0.832667   0.824447  0.845333   
+2  MobileNetV3-Small       JPEG        70  0.802333   0.762290  0.878667   
+3           ResNet18       JPEG        70  0.794667   0.895349  0.667333   
+4  MobileNetV3-Small       JPEG        50  0.785333   0.753254  0.848667   
+5           ResNet18       JPEG        50  0.758000   0.933857  0.555333   
+6  MobileNetV3-Small       JPEG        30  0.770333   0.752648  0.805333   
+7           ResNet18       JPEG        30  0.663667   0.953789  0.344000   
+
+   F1-Score   ROC-AUC  
+0  0.832075  0.910443  
+1  0.834760  0.916455  
+2  0.816352  0.886103  
+3  0.764706  0.908499  
+4  0.798119  0.873233  
+5  0.696488  0.899251  
+6  0.778100  0.851182  
+7  0.505634  0.879092  
+
+CELL 44 OUTPUT 0
+Current directory: /home/student/deepfake_env
+/home/student/deepfake_env/ResNet18_FT_best.pth
+/home/student/deepfake_env/ResNet18_best.pth
+/home/student/deepfake_env/MobileNetV3_Small_best.pth
+/home/student/deepfake_env/MobileNetV3_Small_FT_best.pth
+/home/student/deepfake_env/lib/python3.11/site-packages/distutils-precedence.pth
+
+
+CELL 45 OUTPUT 0
+MobileNetV3-Small restored successfully
+ResNet18 restored successfully
+Device: cpu
+
+
+CELL 46 OUTPUT 0
+          Unnamed: 0  Accuracy  Precision    Recall  F1-Score   ROC-AUC
+0  MobileNetV3-Small  0.831333   0.804534  0.875333  0.838442  0.917299
+1           ResNet18  0.838667   0.830729  0.850667  0.840580  0.919845
+
+CELL 47 OUTPUT 0
+          Unnamed: 0  Parameters  Inference Time (seconds)  Images per Second
+0  MobileNetV3-Small     1518881                 16.284200         184.227661
+1           ResNet18    11177025                 72.593266          41.326147
+
+CELL 48 OUTPUT 0
+Backed up: final_model_results.csv
+Backed up: deployment_results.csv
+Backed up: MobileNetV3-Small_confusion_matrix.png
+Backed up: ResNet18_confusion_matrix.png
+Backed up: ROC_comparison.png
+Clean evaluation backup complete.
+
+
+CELL 49 OUTPUT 0
+Loaded saved rows: 8
+Models available: False False
+Test dataset available: False
+
+
+CELL 50 OUTPUT 0
+Models restored: True
+Test images: 3000
+Class mapping: {'fake': 0, 'real': 1}
+
+
+CELL 51 OUTPUT 0
+Saved conditions: 8
+
+
+CELL 51 OUTPUT 1
+   Accuracy  Precision    Recall  F1-Score   ROC-AUC              Model  \
+0  0.822000   0.787500  0.882000  0.832075  0.910443  MobileNetV3-Small   
+1  0.832667   0.824447  0.845333  0.834760  0.916455           ResNet18   
+2  0.802333   0.762290  0.878667  0.816352  0.886103  MobileNetV3-Small   
+3  0.794667   0.895349  0.667333  0.764706  0.908499           ResNet18   
+4  0.785333   0.753254  0.848667  0.798119  0.873233  MobileNetV3-Small   
+5  0.758000   0.933857  0.555333  0.696488  0.899251           ResNet18   
+6  0.770333   0.752648  0.805333  0.778100  0.851182  MobileNetV3-Small   
+7  0.663667   0.953789  0.344000  0.505634  0.879092           ResNet18   
+
+  Corruption  Severity  Inference Time (s)  
+0       JPEG        90           28.094919  
+1       JPEG        90           86.519642  
+2       JPEG        70           29.130378  
+3       JPEG        70           85.834316  
+4       JPEG        50           30.052291  
+5       JPEG        50           91.592650  
+6       JPEG        30           30.988581  
+7       JPEG        30           90.024495  
+
+CELL 52 OUTPUT 0
+Evaluation helpers restored.
+
+
+CELL 53 OUTPUT 0
+Total saved rows: 8
+
+Saved conditions:
+
+
+CELL 53 OUTPUT 1
+               Model Corruption  Severity  Accuracy  F1-Score
+6  MobileNetV3-Small       JPEG        30  0.770333  0.778100
+7           ResNet18       JPEG        30  0.663667  0.505634
+4  MobileNetV3-Small       JPEG        50  0.785333  0.798119
+5           ResNet18       JPEG        50  0.758000  0.696488
+2  MobileNetV3-Small       JPEG        70  0.802333  0.816352
+3           ResNet18       JPEG        70  0.794667  0.764706
+0  MobileNetV3-Small       JPEG        90  0.822000  0.832075
+1           ResNet18       JPEG        90  0.832667  0.834760
+
+CELL 54 OUTPUT 0
+Saved existing rows: 8
+Pilot images per condition: 500
+
+
+CELL 56 OUTPUT 0
+MobileNetV3-Small Gaussian Blur=1:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 1
+Saved: MobileNetV3-Small Gaussian Blur 1
+
+
+CELL 56 OUTPUT 2
+ResNet18 Gaussian Blur=1:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 3
+Saved: ResNet18 Gaussian Blur 1
+
+
+CELL 56 OUTPUT 4
+MobileNetV3-Small Gaussian Blur=2:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 5
+Saved: MobileNetV3-Small Gaussian Blur 2
+
+
+CELL 56 OUTPUT 6
+ResNet18 Gaussian Blur=2:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 7
+Saved: ResNet18 Gaussian Blur 2
+
+
+CELL 56 OUTPUT 8
+MobileNetV3-Small Gaussian Blur=3:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 9
+Saved: MobileNetV3-Small Gaussian Blur 3
+
+
+CELL 56 OUTPUT 10
+ResNet18 Gaussian Blur=3:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 11
+Saved: ResNet18 Gaussian Blur 3
+
+
+CELL 56 OUTPUT 12
+MobileNetV3-Small Gaussian Blur=5:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 13
+Saved: MobileNetV3-Small Gaussian Blur 5
+
+
+CELL 56 OUTPUT 14
+ResNet18 Gaussian Blur=5:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 15
+Saved: ResNet18 Gaussian Blur 5
+
+
+CELL 56 OUTPUT 16
+MobileNetV3-Small Gaussian Noise=5:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 17
+Saved: MobileNetV3-Small Gaussian Noise 5
+
+
+CELL 56 OUTPUT 18
+ResNet18 Gaussian Noise=5:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 19
+Saved: ResNet18 Gaussian Noise 5
+
+
+CELL 56 OUTPUT 20
+MobileNetV3-Small Gaussian Noise=15:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 21
+Saved: MobileNetV3-Small Gaussian Noise 15
+
+
+CELL 56 OUTPUT 22
+ResNet18 Gaussian Noise=15:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 23
+Saved: ResNet18 Gaussian Noise 15
+
+
+CELL 56 OUTPUT 24
+MobileNetV3-Small Gaussian Noise=25:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 25
+Saved: MobileNetV3-Small Gaussian Noise 25
+
+
+CELL 56 OUTPUT 26
+ResNet18 Gaussian Noise=25:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 27
+Saved: ResNet18 Gaussian Noise 25
+
+
+CELL 56 OUTPUT 28
+MobileNetV3-Small Gaussian Noise=40:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 29
+Saved: MobileNetV3-Small Gaussian Noise 40
+
+
+CELL 56 OUTPUT 30
+ResNet18 Gaussian Noise=40:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 31
+Saved: ResNet18 Gaussian Noise 40
+
+
+CELL 56 OUTPUT 32
+MobileNetV3-Small Brightness=0.6:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 33
+Saved: MobileNetV3-Small Brightness 0.6
+
+
+CELL 56 OUTPUT 34
+ResNet18 Brightness=0.6:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 35
+Saved: ResNet18 Brightness 0.6
+
+
+CELL 56 OUTPUT 36
+MobileNetV3-Small Brightness=0.8:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 37
+Saved: MobileNetV3-Small Brightness 0.8
+
+
+CELL 56 OUTPUT 38
+ResNet18 Brightness=0.8:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 39
+Saved: ResNet18 Brightness 0.8
+
+
+CELL 56 OUTPUT 40
+MobileNetV3-Small Brightness=1.2:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 41
+Saved: MobileNetV3-Small Brightness 1.2
+
+
+CELL 56 OUTPUT 42
+ResNet18 Brightness=1.2:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 43
+Saved: ResNet18 Brightness 1.2
+
+
+CELL 56 OUTPUT 44
+MobileNetV3-Small Brightness=1.4:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 45
+Saved: MobileNetV3-Small Brightness 1.4
+
+
+CELL 56 OUTPUT 46
+ResNet18 Brightness=1.4:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 47
+Saved: ResNet18 Brightness 1.4
+
+
+CELL 56 OUTPUT 48
+MobileNetV3-Small Resolution=0.75:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 49
+Saved: MobileNetV3-Small Resolution 0.75
+
+
+CELL 56 OUTPUT 50
+ResNet18 Resolution=0.75:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 51
+Saved: ResNet18 Resolution 0.75
+
+
+CELL 56 OUTPUT 52
+MobileNetV3-Small Resolution=0.5:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 53
+Saved: MobileNetV3-Small Resolution 0.5
+
+
+CELL 56 OUTPUT 54
+ResNet18 Resolution=0.5:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 55
+Saved: ResNet18 Resolution 0.5
+
+
+CELL 56 OUTPUT 56
+MobileNetV3-Small Resolution=0.25:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 57
+Saved: MobileNetV3-Small Resolution 0.25
+
+
+CELL 56 OUTPUT 58
+ResNet18 Resolution=0.25:   0%|          | 0/500 [00:00<?, ?it/s]
+
+CELL 56 OUTPUT 59
+Saved: ResNet18 Resolution 0.25
+
+
+CELL 57 OUTPUT 0
+Total saved evaluations: 38
+
+Evaluations by corruption:
+Corruption
+Brightness        8
+Gaussian Blur     8
+Gaussian Noise    8
+JPEG              8
+Resolution        6
+dtype: int64
+
+
+CELL 57 OUTPUT 1
+                Model      Corruption  Severity  Accuracy  Precision  \
+24  MobileNetV3-Small      Brightness      0.60  0.830000   0.828685   
+25           ResNet18      Brightness      0.60  0.848000   0.845238   
+26  MobileNetV3-Small      Brightness      0.80  0.858000   0.850980   
+27           ResNet18      Brightness      0.80  0.848000   0.832061   
+28  MobileNetV3-Small      Brightness      1.20  0.856000   0.847656   
+29           ResNet18      Brightness      1.20  0.854000   0.883117   
+30  MobileNetV3-Small      Brightness      1.40  0.828000   0.833333   
+31           ResNet18      Brightness      1.40  0.802000   0.883249   
+8   MobileNetV3-Small   Gaussian Blur      1.00  0.822000   0.794872   
+9            ResNet18   Gaussian Blur      1.00  0.816000   0.887255   
+10  MobileNetV3-Small   Gaussian Blur      2.00  0.546000   0.828571   
+11           ResNet18   Gaussian Blur      2.00  0.618000   0.927536   
+12  MobileNetV3-Small   Gaussian Blur      3.00  0.514000   1.000000   
+13           ResNet18   Gaussian Blur      3.00  0.498000   0.000000   
+14  MobileNetV3-Small   Gaussian Blur      5.00  0.504000   1.000000   
+15           ResNet18   Gaussian Blur      5.00  0.500000   0.000000   
+16  MobileNetV3-Small  Gaussian Noise      5.00  0.790000   0.724458   
+17           ResNet18  Gaussian Noise      5.00  0.812000   0.758278   
+18  MobileNetV3-Small  Gaussian Noise     15.00  0.692000   0.624352   
+19           ResNet18  Gaussian Noise     15.00  0.798000   0.765125   
+20  MobileNetV3-Small  Gaussian Noise     25.00  0.628000   0.577670   
+21           ResNet18  Gaussian Noise     25.00  0.744000   0.754167   
+22  MobileNetV3-Small  Gaussian Noise     40.00  0.580000   0.547393   
+23           ResNet18  Gaussian Noise     40.00  0.640000   0.675000   
+6   MobileNetV3-Small            JPEG     30.00  0.770333   0.752648   
+7            ResNet18            JPEG     30.00  0.663667   0.953789   
+4   MobileNetV3-Small            JPEG     50.00  0.785333   0.753254   
+5            ResNet18            JPEG     50.00  0.758000   0.933857   
+2   MobileNetV3-Small            JPEG     70.00  0.802333   0.762290   
+3            ResNet18            JPEG     70.00  0.794667   0.895349   
+0   MobileNetV3-Small            JPEG     90.00  0.822000   0.787500   
+1            ResNet18            JPEG     90.00  0.832667   0.824447   
+36  MobileNetV3-Small      Resolution      0.25  0.626000   0.909091   
+37           ResNet18      Resolution      0.25  0.522000   0.923077   
+34  MobileNetV3-Small      Resolution      0.50  0.764000   0.836735   
+35           ResNet18      Resolution      0.50  0.762000   0.922581   
+32  MobileNetV3-Small      Resolution      0.75  0.826000   0.780069   
+33           ResNet18      Resolution      0.75  0.828000   0.886792   
+
+      Recall  F1-Score   ROC-AUC  
+24  0.832000  0.830339  0.914048  
+25  0.852000  0.848606  0.928944  
+26  0.868000  0.859406  0.928304  
+27  0.872000  0.851562  0.932064  
+28  0.868000  0.857708  0.927248  
+29  0.816000  0.848233  0.923856  
+30  0.820000  0.826613  0.909008  
+31  0.696000  0.778523  0.902384  
+8   0.868000  0.829828  0.896512  
+9   0.724000  0.797357  0.905504  
+10  0.116000  0.203509  0.788000  
+11  0.256000  0.401254  0.847024  
+12  0.028000  0.054475  0.710112  
+13  0.000000  0.000000  0.763632  
+14  0.008000  0.015873  0.648368  
+15  0.000000  0.000000  0.615120  
+16  0.936000  0.816754  0.909904  
+17  0.916000  0.829710  0.914224  
+18  0.964000  0.757862  0.860960  
+19  0.860000  0.809793  0.872032  
+20  0.952000  0.719033  0.782224  
+21  0.724000  0.738776  0.812768  
+22  0.924000  0.687500  0.703728  
+23  0.540000  0.600000  0.694224  
+6   0.805333  0.778100  0.851182  
+7   0.344000  0.505634  0.879092  
+4   0.848667  0.798119  0.873233  
+5   0.555333  0.696488  0.899251  
+2   0.878667  0.816352  0.886103  
+3   0.667333  0.764706  0.908499  
+0   0.882000  0.832075  0.910443  
+1   0.845333  0.834760  0.916455  
+36  0.280000  0.428135  0.806320  
+37  0.048000  0.091255  0.832704  
+34  0.656000  0.735426  0.865984  
+35  0.572000  0.706173  0.893248  
+32  0.908000  0.839187  0.907536  
+33  0.752000  0.813853  0.915984  
+
+CELL 58 OUTPUT 0
+<Figure size 800x500 with 1 Axes>
+
+CELL 58 OUTPUT 1
+<Figure size 800x500 with 1 Axes>
+
+CELL 58 OUTPUT 2
+<Figure size 800x500 with 1 Axes>
+
+CELL 58 OUTPUT 3
+<Figure size 800x500 with 1 Axes>
+
+CELL 58 OUTPUT 4
+<Figure size 800x500 with 1 Axes>
+
+CELL 58 OUTPUT 5
+Robustness graphs saved.
+
+
+CELL 59 OUTPUT 0
+Total saved rows: 38
+
+Rows by corruption:
+Corruption
+Brightness        8
+Gaussian Blur     8
+Gaussian Noise    8
+JPEG              8
+Resolution        6
+dtype: int64
+
+Rows by model:
+Model
+MobileNetV3-Small    19
+ResNet18             19
+dtype: int64
+
+
+CELL 59 OUTPUT 1
+                Model      Corruption  Severity  Accuracy  Precision  \
+24  MobileNetV3-Small      Brightness      0.60  0.830000   0.828685   
+25           ResNet18      Brightness      0.60  0.848000   0.845238   
+26  MobileNetV3-Small      Brightness      0.80  0.858000   0.850980   
+27           ResNet18      Brightness      0.80  0.848000   0.832061   
+28  MobileNetV3-Small      Brightness      1.20  0.856000   0.847656   
+29           ResNet18      Brightness      1.20  0.854000   0.883117   
+30  MobileNetV3-Small      Brightness      1.40  0.828000   0.833333   
+31           ResNet18      Brightness      1.40  0.802000   0.883249   
+8   MobileNetV3-Small   Gaussian Blur      1.00  0.822000   0.794872   
+9            ResNet18   Gaussian Blur      1.00  0.816000   0.887255   
+10  MobileNetV3-Small   Gaussian Blur      2.00  0.546000   0.828571   
+11           ResNet18   Gaussian Blur      2.00  0.618000   0.927536   
+12  MobileNetV3-Small   Gaussian Blur      3.00  0.514000   1.000000   
+13           ResNet18   Gaussian Blur      3.00  0.498000   0.000000   
+14  MobileNetV3-Small   Gaussian Blur      5.00  0.504000   1.000000   
+15           ResNet18   Gaussian Blur      5.00  0.500000   0.000000   
+16  MobileNetV3-Small  Gaussian Noise      5.00  0.790000   0.724458   
+17           ResNet18  Gaussian Noise      5.00  0.812000   0.758278   
+18  MobileNetV3-Small  Gaussian Noise     15.00  0.692000   0.624352   
+19           ResNet18  Gaussian Noise     15.00  0.798000   0.765125   
+20  MobileNetV3-Small  Gaussian Noise     25.00  0.628000   0.577670   
+21           ResNet18  Gaussian Noise     25.00  0.744000   0.754167   
+22  MobileNetV3-Small  Gaussian Noise     40.00  0.580000   0.547393   
+23           ResNet18  Gaussian Noise     40.00  0.640000   0.675000   
+6   MobileNetV3-Small            JPEG     30.00  0.770333   0.752648   
+7            ResNet18            JPEG     30.00  0.663667   0.953789   
+4   MobileNetV3-Small            JPEG     50.00  0.785333   0.753254   
+5            ResNet18            JPEG     50.00  0.758000   0.933857   
+2   MobileNetV3-Small            JPEG     70.00  0.802333   0.762290   
+3            ResNet18            JPEG     70.00  0.794667   0.895349   
+0   MobileNetV3-Small            JPEG     90.00  0.822000   0.787500   
+1            ResNet18            JPEG     90.00  0.832667   0.824447   
+36  MobileNetV3-Small      Resolution      0.25  0.626000   0.909091   
+37           ResNet18      Resolution      0.25  0.522000   0.923077   
+34  MobileNetV3-Small      Resolution      0.50  0.764000   0.836735   
+35           ResNet18      Resolution      0.50  0.762000   0.922581   
+32  MobileNetV3-Small      Resolution      0.75  0.826000   0.780069   
+33           ResNet18      Resolution      0.75  0.828000   0.886792   
+
+      Recall  F1-Score   ROC-AUC  
+24  0.832000  0.830339  0.914048  
+25  0.852000  0.848606  0.928944  
+26  0.868000  0.859406  0.928304  
+27  0.872000  0.851562  0.932064  
+28  0.868000  0.857708  0.927248  
+29  0.816000  0.848233  0.923856  
+30  0.820000  0.826613  0.909008  
+31  0.696000  0.778523  0.902384  
+8   0.868000  0.829828  0.896512  
+9   0.724000  0.797357  0.905504  
+10  0.116000  0.203509  0.788000  
+11  0.256000  0.401254  0.847024  
+12  0.028000  0.054475  0.710112  
+13  0.000000  0.000000  0.763632  
+14  0.008000  0.015873  0.648368  
+15  0.000000  0.000000  0.615120  
+16  0.936000  0.816754  0.909904  
+17  0.916000  0.829710  0.914224  
+18  0.964000  0.757862  0.860960  
+19  0.860000  0.809793  0.872032  
+20  0.952000  0.719033  0.782224  
+21  0.724000  0.738776  0.812768  
+22  0.924000  0.687500  0.703728  
+23  0.540000  0.600000  0.694224  
+6   0.805333  0.778100  0.851182  
+7   0.344000  0.505634  0.879092  
+4   0.848667  0.798119  0.873233  
+5   0.555333  0.696488  0.899251  
+2   0.878667  0.816352  0.886103  
+3   0.667333  0.764706  0.908499  
+0   0.882000  0.832075  0.910443  
+1   0.845333  0.834760  0.916455  
+36  0.280000  0.428135  0.806320  
+37  0.048000  0.091255  0.832704  
+34  0.656000  0.735426  0.865984  
+35  0.572000  0.706173  0.893248  
+32  0.908000  0.839187  0.907536  
+33  0.752000  0.813853  0.915984  
+
+CELL 59 OUTPUT 2
+<Figure size 800x500 with 1 Axes>
+
+CELL 59 OUTPUT 3
+<Figure size 800x500 with 1 Axes>
+
+CELL 59 OUTPUT 4
+<Figure size 800x500 with 1 Axes>
+
+CELL 59 OUTPUT 5
+<Figure size 800x500 with 1 Axes>
+
+CELL 59 OUTPUT 6
+<Figure size 800x500 with 1 Axes>
+
+CELL 59 OUTPUT 7
+Robustness tables and plots saved.
+
+
+CELL 60 OUTPUT 0
+BinaryOutputTarget fixed.
+make_gradcam() updated.
+
+
+CELL 61 OUTPUT 0
+P(fake): 0.9744
+Prediction: Fake
+Heatmap shape: (224, 224)
+
+
+CELL 61 OUTPUT 1
+<Figure size 1000x400 with 2 Axes>
+
+CELL 62 OUTPUT 0
+<Figure size 1200x1600 with 12 Axes>
+
+CELL 62 OUTPUT 1
+Grad-CAM figure saved: /home/student/deepfake_env/deepfake_results/GradCAM_comparison.png
+
+
+CELL 63 OUTPUT 0
+Finished consistency analysis: MobileNetV3-Small
+Finished consistency analysis: ResNet18
+
+
+CELL 63 OUTPUT 1
+                   count      mean       std
+Model                                       
+MobileNetV3-Small     20  0.930226  0.058124
+ResNet18              20  0.901721  0.149931
+
+CELL 63 OUTPUT 2
+Consistency results saved: /home/student/deepfake_env/deepfake_results/explanation_consistency.csv
+
+
+CELL 64 OUTPUT 0
+CLEAN TEST PERFORMANCE
+
+
+CELL 64 OUTPUT 1
+          Unnamed: 0  Accuracy  Precision    Recall  F1-Score   ROC-AUC
+0  MobileNetV3-Small  0.831333   0.804534  0.875333  0.838442  0.917299
+1           ResNet18  0.838667   0.830729  0.850667  0.840580  0.919845
+
+CELL 64 OUTPUT 2
+DEPLOYMENT COST
+
+
+CELL 64 OUTPUT 3
+          Unnamed: 0  Parameters  Inference Time (seconds)  Images per Second
+0  MobileNetV3-Small     1518881                 16.284200         184.227661
+1           ResNet18    11177025                 72.593266          41.326147
+
+CELL 64 OUTPUT 4
+Final comparison tables saved.
+
+
+CELL 65 OUTPUT 0
+       Corruption              Model  Conditions  Mean_Accuracy  Mean_F1  \
+0      Brightness  MobileNetV3-Small           4         0.8430   0.8435   
+1      Brightness           ResNet18           4         0.8380   0.8317   
+2   Gaussian Blur  MobileNetV3-Small           4         0.5965   0.2759   
+3   Gaussian Blur           ResNet18           4         0.6080   0.2997   
+4  Gaussian Noise  MobileNetV3-Small           4         0.6725   0.7453   
+5  Gaussian Noise           ResNet18           4         0.7485   0.7446   
+6            JPEG  MobileNetV3-Small           4         0.7950   0.8062   
+7            JPEG           ResNet18           4         0.7622   0.7004   
+8      Resolution  MobileNetV3-Small           3         0.7387   0.6676   
+9      Resolution           ResNet18           3         0.7040   0.5371   
+
+   Mean_ROC_AUC Sample_Sizes  
+0        0.9197          500  
+1        0.9218          500  
+2        0.7607          500  
+3        0.7828          500  
+4        0.8142          500  
+5        0.8233          500  
+6        0.8802               
+7        0.9008               
+8        0.8599          500  
+9        0.8806          500  
+
+CELL 65 OUTPUT 1
+Robustness summary saved.
+
+
+CELL 66 OUTPUT 0
+PROJECT OUTPUTS
+
+GradCAM_comparison.png                               1881.5 KB
+MobileNetV3-Small_confusion_matrix.png                 69.2 KB
+ROC_comparison.png                                    159.2 KB
+ResNet18_confusion_matrix.png                          68.3 KB
+clean_test_metrics_final.csv                            0.3 KB
+deployment_metrics_final.csv                            0.2 KB
+deployment_results.csv                                  0.2 KB
+explanation_consistency.csv                             2.5 KB
+final_model_results.csv                                 0.3 KB
+robustness_brightness.png                             145.1 KB
+robustness_gaussian_blur.png                          139.1 KB
+robustness_gaussian_noise.png                         163.4 KB
+robustness_jpeg.png                                   123.0 KB
+robustness_resolution.png                             132.2 KB
+robustness_results.csv                                  4.5 KB
+robustness_summary.csv                                  0.8 KB
+
+Verification complete.
+
+
+CELL 67 OUTPUT 0
+===== SAVED PROJECT OUTPUTS =====
+GradCAM_comparison.png  (1881.5 KB)
+MobileNetV3-Small_confusion_matrix.png  (69.2 KB)
+ROC_comparison.png  (159.2 KB)
+ResNet18_confusion_matrix.png  (68.3 KB)
+clean_test_metrics_final.csv  (0.3 KB)
+deployment_metrics_final.csv  (0.2 KB)
+deployment_results.csv  (0.2 KB)
+explanation_consistency.csv  (2.5 KB)
+final_model_results.csv  (0.3 KB)
+robustness_brightness.png  (145.1 KB)
+robustness_gaussian_blur.png  (139.1 KB)
+robustness_gaussian_noise.png  (163.4 KB)
+robustness_jpeg.png  (123.0 KB)
+robustness_resolution.png  (132.2 KB)
+robustness_results.csv  (4.5 KB)
+robustness_summary.csv  (0.8 KB)
+
+===== ROBUSTNESS RESULTS =====
+Total rows: 38
+
+Conditions per corruption:
+Corruption      Model            
+Brightness      MobileNetV3-Small    4
+                ResNet18             4
+Gaussian Blur   MobileNetV3-Small    4
+                ResNet18             4
+Gaussian Noise  MobileNetV3-Small    4
+                ResNet18             4
+JPEG            MobileNetV3-Small    4
+                ResNet18             4
+Resolution      MobileNetV3-Small    3
+                ResNet18             3
+dtype: int64
+
+
+CELL 67 OUTPUT 1
+   Accuracy  Precision    Recall  F1-Score   ROC-AUC              Model  \
+0  0.822000   0.787500  0.882000  0.832075  0.910443  MobileNetV3-Small   
+1  0.832667   0.824447  0.845333  0.834760  0.916455           ResNet18   
+2  0.802333   0.762290  0.878667  0.816352  0.886103  MobileNetV3-Small   
+3  0.794667   0.895349  0.667333  0.764706  0.908499           ResNet18   
+4  0.785333   0.753254  0.848667  0.798119  0.873233  MobileNetV3-Small   
+5  0.758000   0.933857  0.555333  0.696488  0.899251           ResNet18   
+6  0.770333   0.752648  0.805333  0.778100  0.851182  MobileNetV3-Small   
+7  0.663667   0.953789  0.344000  0.505634  0.879092           ResNet18   
+8  0.822000   0.794872  0.868000  0.829828  0.896512  MobileNetV3-Small   
+9  0.816000   0.887255  0.724000  0.797357  0.905504           ResNet18   
+
+      Corruption  Severity  Inference Time (s)  Num Images  Sample Seed  
+0           JPEG      90.0           28.094919         NaN          NaN  
+1           JPEG      90.0           86.519642         NaN          NaN  
+2           JPEG      70.0           29.130378         NaN          NaN  
+3           JPEG      70.0           85.834316         NaN          NaN  
+4           JPEG      50.0           30.052291         NaN          NaN  
+5           JPEG      50.0           91.592650         NaN          NaN  
+6           JPEG      30.0           30.988581         NaN          NaN  
+7           JPEG      30.0           90.024495         NaN          NaN  
+8  Gaussian Blur       1.0            4.786749       500.0         42.0  
+9  Gaussian Blur       1.0           10.936414       500.0         42.0  
+
+CELL 68 OUTPUT 0
+===== SAVED PROJECT OUTPUTS =====
+GradCAM_comparison.png  (1881.5 KB)
+MobileNetV3-Small_confusion_matrix.png  (69.2 KB)
+ROC_comparison.png  (159.2 KB)
+ResNet18_confusion_matrix.png  (68.3 KB)
+clean_test_metrics_final.csv  (0.3 KB)
+deployment_metrics_final.csv  (0.2 KB)
+deployment_results.csv  (0.2 KB)
+explanation_consistency.csv  (2.5 KB)
+final_model_results.csv  (0.3 KB)
+robustness_brightness.png  (145.1 KB)
+robustness_gaussian_blur.png  (139.1 KB)
+robustness_gaussian_noise.png  (163.4 KB)
+robustness_jpeg.png  (123.0 KB)
+robustness_resolution.png  (132.2 KB)
+robustness_results.csv  (4.5 KB)
+robustness_summary.csv  (0.8 KB)
+
+===== ROBUSTNESS RESULTS =====
+Total rows: 38
+
+Conditions per corruption:
+Corruption      Model            
+Brightness      MobileNetV3-Small    4
+                ResNet18             4
+Gaussian Blur   MobileNetV3-Small    4
+                ResNet18             4
+Gaussian Noise  MobileNetV3-Small    4
+                ResNet18             4
+JPEG            MobileNetV3-Small    4
+                ResNet18             4
+Resolution      MobileNetV3-Small    3
+                ResNet18             3
+dtype: int64
+
+
+CELL 68 OUTPUT 1
+   Accuracy  Precision    Recall  F1-Score   ROC-AUC              Model  \
+0  0.822000   0.787500  0.882000  0.832075  0.910443  MobileNetV3-Small   
+1  0.832667   0.824447  0.845333  0.834760  0.916455           ResNet18   
+2  0.802333   0.762290  0.878667  0.816352  0.886103  MobileNetV3-Small   
+3  0.794667   0.895349  0.667333  0.764706  0.908499           ResNet18   
+4  0.785333   0.753254  0.848667  0.798119  0.873233  MobileNetV3-Small   
+5  0.758000   0.933857  0.555333  0.696488  0.899251           ResNet18   
+6  0.770333   0.752648  0.805333  0.778100  0.851182  MobileNetV3-Small   
+7  0.663667   0.953789  0.344000  0.505634  0.879092           ResNet18   
+8  0.822000   0.794872  0.868000  0.829828  0.896512  MobileNetV3-Small   
+9  0.816000   0.887255  0.724000  0.797357  0.905504           ResNet18   
+
+      Corruption  Severity  Inference Time (s)  Num Images  Sample Seed  
+0           JPEG      90.0           28.094919         NaN          NaN  
+1           JPEG      90.0           86.519642         NaN          NaN  
+2           JPEG      70.0           29.130378         NaN          NaN  
+3           JPEG      70.0           85.834316         NaN          NaN  
+4           JPEG      50.0           30.052291         NaN          NaN  
+5           JPEG      50.0           91.592650         NaN          NaN  
+6           JPEG      30.0           30.988581         NaN          NaN  
+7           JPEG      30.0           90.024495         NaN          NaN  
+8  Gaussian Blur       1.0            4.786749       500.0         42.0  
+9  Gaussian Blur       1.0           10.936414       500.0         42.0  
+
+CELL 69 OUTPUT 0
+    Accuracy  Precision    Recall  F1-Score   ROC-AUC              Model  \
+24  0.830000   0.828685  0.832000  0.830339  0.914048  MobileNetV3-Small   
+26  0.858000   0.850980  0.868000  0.859406  0.928304  MobileNetV3-Small   
+28  0.856000   0.847656  0.868000  0.857708  0.927248  MobileNetV3-Small   
+30  0.828000   0.833333  0.820000  0.826613  0.909008  MobileNetV3-Small   
+25  0.848000   0.845238  0.852000  0.848606  0.928944           ResNet18   
+27  0.848000   0.832061  0.872000  0.851562  0.932064           ResNet18   
+29  0.854000   0.883117  0.816000  0.848233  0.923856           ResNet18   
+31  0.802000   0.883249  0.696000  0.778523  0.902384           ResNet18   
+8   0.822000   0.794872  0.868000  0.829828  0.896512  MobileNetV3-Small   
+10  0.546000   0.828571  0.116000  0.203509  0.788000  MobileNetV3-Small   
+12  0.514000   1.000000  0.028000  0.054475  0.710112  MobileNetV3-Small   
+14  0.504000   1.000000  0.008000  0.015873  0.648368  MobileNetV3-Small   
+9   0.816000   0.887255  0.724000  0.797357  0.905504           ResNet18   
+11  0.618000   0.927536  0.256000  0.401254  0.847024           ResNet18   
+13  0.498000   0.000000  0.000000  0.000000  0.763632           ResNet18   
+15  0.500000   0.000000  0.000000  0.000000  0.615120           ResNet18   
+16  0.790000   0.724458  0.936000  0.816754  0.909904  MobileNetV3-Small   
+18  0.692000   0.624352  0.964000  0.757862  0.860960  MobileNetV3-Small   
+20  0.628000   0.577670  0.952000  0.719033  0.782224  MobileNetV3-Small   
+22  0.580000   0.547393  0.924000  0.687500  0.703728  MobileNetV3-Small   
+17  0.812000   0.758278  0.916000  0.829710  0.914224           ResNet18   
+19  0.798000   0.765125  0.860000  0.809793  0.872032           ResNet18   
+21  0.744000   0.754167  0.724000  0.738776  0.812768           ResNet18   
+23  0.640000   0.675000  0.540000  0.600000  0.694224           ResNet18   
+6   0.770333   0.752648  0.805333  0.778100  0.851182  MobileNetV3-Small   
+4   0.785333   0.753254  0.848667  0.798119  0.873233  MobileNetV3-Small   
+2   0.802333   0.762290  0.878667  0.816352  0.886103  MobileNetV3-Small   
+0   0.822000   0.787500  0.882000  0.832075  0.910443  MobileNetV3-Small   
+7   0.663667   0.953789  0.344000  0.505634  0.879092           ResNet18   
+5   0.758000   0.933857  0.555333  0.696488  0.899251           ResNet18   
+3   0.794667   0.895349  0.667333  0.764706  0.908499           ResNet18   
+1   0.832667   0.824447  0.845333  0.834760  0.916455           ResNet18   
+36  0.626000   0.909091  0.280000  0.428135  0.806320  MobileNetV3-Small   
+34  0.764000   0.836735  0.656000  0.735426  0.865984  MobileNetV3-Small   
+32  0.826000   0.780069  0.908000  0.839187  0.907536  MobileNetV3-Small   
+37  0.522000   0.923077  0.048000  0.091255  0.832704           ResNet18   
+35  0.762000   0.922581  0.572000  0.706173  0.893248           ResNet18   
+33  0.828000   0.886792  0.752000  0.813853  0.915984           ResNet18   
+
+        Corruption  Severity  Inference Time (s)  Num Images  Sample Seed  
+24      Brightness      0.60            2.732307       500.0         42.0  
+26      Brightness      0.80            2.735968       500.0         42.0  
+28      Brightness      1.20            2.753390       500.0         42.0  
+30      Brightness      1.40            2.760938       500.0         42.0  
+25      Brightness      0.60           11.686275       500.0         42.0  
+27      Brightness      0.80           10.824365       500.0         42.0  
+29      Brightness      1.20           10.830254       500.0         42.0  
+31      Brightness      1.40           10.735735       500.0         42.0  
+8    Gaussian Blur      1.00            4.786749       500.0         42.0  
+10   Gaussian Blur      2.00            3.477057       500.0         42.0  
+12   Gaussian Blur      3.00            3.453846       500.0         42.0  
+14   Gaussian Blur      5.00            3.967154       500.0         42.0  
+9    Gaussian Blur      1.00           10.936414       500.0         42.0  
+11   Gaussian Blur      2.00           11.541188       500.0         42.0  
+13   Gaussian Blur      3.00           12.552626       500.0         42.0  
+15   Gaussian Blur      5.00           12.297482       500.0         42.0  
+16  Gaussian Noise      5.00            4.543193       500.0         42.0  
+18  Gaussian Noise     15.00            4.935672       500.0         42.0  
+20  Gaussian Noise     25.00            4.389972       500.0         42.0  
+22  Gaussian Noise     40.00            5.261547       500.0         42.0  
+17  Gaussian Noise      5.00           13.362747       500.0         42.0  
+19  Gaussian Noise     15.00           12.889761       500.0         42.0  
+21  Gaussian Noise     25.00           13.103985       500.0         42.0  
+23  Gaussian Noise     40.00           13.552808       500.0         42.0  
+6             JPEG     30.00           30.988581         NaN          NaN  
+4             JPEG     50.00           30.052291         NaN          NaN  
+2             JPEG     70.00           29.130378         NaN          NaN  
+0             JPEG     90.00           28.094919         NaN          NaN  
+7             JPEG     30.00           90.024495         NaN          NaN  
+5             JPEG     50.00           91.592650         NaN          NaN  
+3             JPEG     70.00           85.834316         NaN          NaN  
+1             JPEG     90.00           86.519642         NaN          NaN  
+36      Resolution      0.25            3.074318       500.0         42.0  
+34      Resolution      0.50            3.143827       500.0         42.0  
+32      Resolution      0.75            3.269642       500.0         42.0  
+37      Resolution      0.25           10.955645       500.0         42.0  
+35      Resolution      0.50           11.087749       500.0         42.0  
+33      Resolution      0.75           11.286398       500.0         42.0  
+
+CELL 69 OUTPUT 1
+<Figure size 800x500 with 1 Axes>
+
+CELL 69 OUTPUT 2
+<Figure size 800x500 with 1 Axes>
+
+CELL 69 OUTPUT 3
+<Figure size 800x500 with 1 Axes>
+
+CELL 69 OUTPUT 4
+<Figure size 800x500 with 1 Axes>
+
+CELL 69 OUTPUT 5
+<Figure size 800x500 with 1 Axes>
+
+CELL 69 OUTPUT 6
+<Figure size 800x500 with 1 Axes>
+
+CELL 69 OUTPUT 7
+<Figure size 800x500 with 1 Axes>
+
+CELL 69 OUTPUT 8
+<Figure size 800x500 with 1 Axes>
+
+CELL 69 OUTPUT 9
+<Figure size 800x500 with 1 Axes>
+
+CELL 69 OUTPUT 10
+<Figure size 800x500 with 1 Axes>
+
+CELL 69 OUTPUT 11
+Robustness graphs saved.
+
+
+CELL 70 OUTPUT 0
+               Model  Accuracy  Precision  Recall  F1-Score  ROC-AUC
+0  MobileNetV3-Small    0.8313     0.8045  0.8753    0.8384   0.9173
+1           ResNet18    0.8387     0.8307  0.8507    0.8406   0.9198
+
+CELL 70 OUTPUT 1
+Clean comparison table saved.
+
+
+CELL 71 OUTPUT 0
+NOT FOUND: Grad-CAM_comparison.png
+NOT FOUND: MobileNet_GradCAM.png
+NOT FOUND: ResNet18_GradCAM.png
+FOUND: explanation_consistency.csv
+
+
+CELL 72 OUTPUT 0
+Backed up: MobileNetV3_Small_best.pth
+Backed up: MobileNetV3_Small_FT_best.pth
+Backed up: ResNet18_best.pth
+Backed up: ResNet18_FT_best.pth
+
+Backup ZIP created: /home/student/deepfake_env/deepfake_project_backup.zip
+
+
+CELL 73 OUTPUT 0
+===== GRAD-CAM FILES =====
+/home/student/deepfake_env/deepfake_results/GradCAM_comparison.png
+/home/student/deepfake_env/deepfake_project_backup/deepfake_results/GradCAM_comparison.png
+
+===== EXPLANATION CONSISTENCY =====
+Rows: 40
+
+
+CELL 73 OUTPUT 1
+                Model  Image_Index  JPEG_Quality  Clean_P_Fake  \
+0   MobileNetV3-Small          256            50      0.773457   
+1   MobileNetV3-Small          266            50      0.307894   
+2   MobileNetV3-Small          281            50      0.984840   
+3   MobileNetV3-Small          384            50      0.886993   
+4   MobileNetV3-Small          602            50      0.893711   
+5   MobileNetV3-Small         1292            50      0.801049   
+6   MobileNetV3-Small         1309            50      0.912165   
+7   MobileNetV3-Small         1351            50      0.125074   
+8   MobileNetV3-Small         1538            50      0.718547   
+9   MobileNetV3-Small         1574            50      0.151260   
+10  MobileNetV3-Small         1952            50      0.447967   
+11  MobileNetV3-Small         2083            50      0.890068   
+12  MobileNetV3-Small         2148            50      0.434859   
+13  MobileNetV3-Small         2202            50      0.223435   
+14  MobileNetV3-Small         2278            50      0.027424   
+15  MobileNetV3-Small         2307            50      0.075200   
+16  MobileNetV3-Small         2355            50      0.684945   
+17  MobileNetV3-Small         2518            50      0.139652   
+18  MobileNetV3-Small         2563            50      0.405799   
+19  MobileNetV3-Small         2919            50      0.051253   
+20           ResNet18          256            50      0.980543   
+21           ResNet18          266            50      0.760566   
+22           ResNet18          281            50      0.786365   
+23           ResNet18          384            50      0.642446   
+24           ResNet18          602            50      0.950337   
+25           ResNet18         1292            50      0.129898   
+26           ResNet18         1309            50      0.261249   
+27           ResNet18         1351            50      0.055206   
+28           ResNet18         1538            50      0.562913   
+29           ResNet18         1574            50      0.286309   
+30           ResNet18         1952            50      0.296972   
+31           ResNet18         2083            50      0.760514   
+32           ResNet18         2148            50      0.019126   
+33           ResNet18         2202            50      0.089141   
+34           ResNet18         2278            50      0.012664   
+35           ResNet18         2307            50      0.028938   
+36           ResNet18         2355            50      0.149212   
+37           ResNet18         2518            50      0.069466   
+38           ResNet18         2563            50      0.645641   
+39           ResNet18         2919            50      0.356837   
+
+    Clean_Prediction  Heatmap_Cosine_Similarity  
+0                  1                   0.965566  
+1                  0                   0.915544  
+2                  1                   0.978217  
+3                  1                   0.728745  
+4                  1                   0.995672  
+5                  1                   0.951473  
+6                  1                   0.983199  
+7                  0                   0.955886  
+8                  1                   0.914255  
+9                  0                   0.953319  
+10                 0                   0.901255  
+11                 1                   0.948777  
+12                 0                   0.893274  
+13                 0                   0.914234  
+14                 0                   0.975979  
+15                 0                   0.955201  
+16                 1                   0.919619  
+17                 0                   0.901128  
+18                 0                   0.973138  
+19                 0                   0.880050  
+20                 1                   0.950665  
+21                 1                   0.918574  
+22                 1                   0.955794  
+23                 1                   0.491706  
+24                 1                   0.923157  
+25                 0                   0.967945  
+26                 0                   0.963421  
+27                 0                   0.987394  
+28                 1                   0.874040  
+29                 0                   0.951947  
+30                 0                   0.962475  
+31                 1                   0.953253  
+32                 0                   0.971943  
+33                 0                   0.968180  
+34                 0                   0.972542  
+35                 0                   0.975127  
+36                 0                   0.990292  
+37                 0                   0.981041  
+38                 1                   0.472825  
+39                 0                   0.802103  
+
+CELL 74 OUTPUT 0
+Total rows: 38
+
+Rows per corruption and model:
+
+
+CELL 74 OUTPUT 1
+Model           MobileNetV3-Small  ResNet18
+Corruption                                 
+Brightness                      4         4
+Gaussian Blur                   4         4
+Gaussian Noise                  4         4
+JPEG                            4         4
+Resolution                      3         3
+
+CELL 75 OUTPUT 0
+<Figure size 800x500 with 1 Axes>
+
+CELL 75 OUTPUT 1
+<Figure size 800x500 with 1 Axes>
+
+CELL 75 OUTPUT 2
+<Figure size 800x500 with 1 Axes>
+
+CELL 75 OUTPUT 3
+<Figure size 800x500 with 1 Axes>
+
+CELL 75 OUTPUT 4
+<Figure size 800x500 with 1 Axes>
+
+CELL 75 OUTPUT 5
+<Figure size 800x500 with 1 Axes>
+
+CELL 75 OUTPUT 6
+<Figure size 800x500 with 1 Axes>
+
+CELL 75 OUTPUT 7
+<Figure size 800x500 with 1 Axes>
+
+CELL 75 OUTPUT 8
+<Figure size 800x500 with 1 Axes>
+
+CELL 75 OUTPUT 9
+<Figure size 800x500 with 1 Axes>
+
+CELL 75 OUTPUT 10
+All robustness graphs saved successfully.
+Robustness rows: 38
+Corruption types: <StringArray>
+['JPEG', 'Gaussian Blur', 'Gaussian Noise', 'Brightness', 'Resolution']
+Length: 5, dtype: str
+
+
+CELL 76 OUTPUT 0
+=================================================================
+1. CLEAN TEST PERFORMANCE
+=================================================================
+
+
+CELL 76 OUTPUT 1
+          Unnamed: 0  Accuracy  Precision    Recall  F1-Score   ROC-AUC
+0  MobileNetV3-Small  0.831333   0.804534  0.875333  0.838442  0.917299
+1           ResNet18  0.838667   0.830729  0.850667  0.840580  0.919845
+
+CELL 76 OUTPUT 2
+
+=================================================================
+2. ROBUSTNESS RESULTS — ALL CONDITIONS
+=================================================================
+
+
+CELL 76 OUTPUT 3
+                Model      Corruption  Severity  Accuracy  F1-Score
+24  MobileNetV3-Small      Brightness      0.60  0.830000  0.830339
+25           ResNet18      Brightness      0.60  0.848000  0.848606
+26  MobileNetV3-Small      Brightness      0.80  0.858000  0.859406
+27           ResNet18      Brightness      0.80  0.848000  0.851562
+28  MobileNetV3-Small      Brightness      1.20  0.856000  0.857708
+29           ResNet18      Brightness      1.20  0.854000  0.848233
+30  MobileNetV3-Small      Brightness      1.40  0.828000  0.826613
+31           ResNet18      Brightness      1.40  0.802000  0.778523
+8   MobileNetV3-Small   Gaussian Blur      1.00  0.822000  0.829828
+9            ResNet18   Gaussian Blur      1.00  0.816000  0.797357
+10  MobileNetV3-Small   Gaussian Blur      2.00  0.546000  0.203509
+11           ResNet18   Gaussian Blur      2.00  0.618000  0.401254
+12  MobileNetV3-Small   Gaussian Blur      3.00  0.514000  0.054475
+13           ResNet18   Gaussian Blur      3.00  0.498000  0.000000
+14  MobileNetV3-Small   Gaussian Blur      5.00  0.504000  0.015873
+15           ResNet18   Gaussian Blur      5.00  0.500000  0.000000
+16  MobileNetV3-Small  Gaussian Noise      5.00  0.790000  0.816754
+17           ResNet18  Gaussian Noise      5.00  0.812000  0.829710
+18  MobileNetV3-Small  Gaussian Noise     15.00  0.692000  0.757862
+19           ResNet18  Gaussian Noise     15.00  0.798000  0.809793
+20  MobileNetV3-Small  Gaussian Noise     25.00  0.628000  0.719033
+21           ResNet18  Gaussian Noise     25.00  0.744000  0.738776
+22  MobileNetV3-Small  Gaussian Noise     40.00  0.580000  0.687500
+23           ResNet18  Gaussian Noise     40.00  0.640000  0.600000
+6   MobileNetV3-Small            JPEG     30.00  0.770333  0.778100
+7            ResNet18            JPEG     30.00  0.663667  0.505634
+4   MobileNetV3-Small            JPEG     50.00  0.785333  0.798119
+5            ResNet18            JPEG     50.00  0.758000  0.696488
+2   MobileNetV3-Small            JPEG     70.00  0.802333  0.816352
+3            ResNet18            JPEG     70.00  0.794667  0.764706
+0   MobileNetV3-Small            JPEG     90.00  0.822000  0.832075
+1            ResNet18            JPEG     90.00  0.832667  0.834760
+36  MobileNetV3-Small      Resolution      0.25  0.626000  0.428135
+37           ResNet18      Resolution      0.25  0.522000  0.091255
+34  MobileNetV3-Small      Resolution      0.50  0.764000  0.735426
+35           ResNet18      Resolution      0.50  0.762000  0.706173
+32  MobileNetV3-Small      Resolution      0.75  0.826000  0.839187
+33           ResNet18      Resolution      0.75  0.828000  0.813853
+
+CELL 76 OUTPUT 4
+
+=================================================================
+3. ROBUSTNESS SUMMARY — WORST CONDITION PER MODEL
+=================================================================
+
+
+CELL 76 OUTPUT 5
+                                  Conditions  Min_Accuracy  Max_Accuracy  \
+Model             Corruption                                               
+MobileNetV3-Small Brightness               4        0.8280        0.8580   
+                  Gaussian Blur            4        0.5040        0.8220   
+                  Gaussian Noise           4        0.5800        0.7900   
+                  JPEG                     4        0.7703        0.8220   
+                  Resolution               3        0.6260        0.8260   
+ResNet18          Brightness               4        0.8020        0.8540   
+                  Gaussian Blur            4        0.4980        0.8160   
+                  Gaussian Noise           4        0.6400        0.8120   
+                  JPEG                     4        0.6637        0.8327   
+                  Resolution               3        0.5220        0.8280   
+
+                                  Min_F1  Max_F1  
+Model             Corruption                      
+MobileNetV3-Small Brightness      0.8266  0.8594  
+                  Gaussian Blur   0.0159  0.8298  
+                  Gaussian Noise  0.6875  0.8168  
+                  JPEG            0.7781  0.8321  
+                  Resolution      0.4281  0.8392  
+ResNet18          Brightness      0.7785  0.8516  
+                  Gaussian Blur   0.0000  0.7974  
+                  Gaussian Noise  0.6000  0.8297  
+                  JPEG            0.5056  0.8348  
+                  Resolution      0.0913  0.8139  
+
+CELL 76 OUTPUT 6
+
+=================================================================
+4. EXPLANATION-CONSISTENCY DATA
+=================================================================
+Rows: 40
+Columns: ['Model', 'Image_Index', 'JPEG_Quality', 'Clean_P_Fake', 'Clean_Prediction', 'Heatmap_Cosine_Similarity']
+
+
+CELL 76 OUTPUT 7
+                  Heatmap_Cosine_Similarity                        
+                                       mean     std     min     max
+Model                                                              
+MobileNetV3-Small                    0.9302  0.0581  0.7287  0.9957
+ResNet18                             0.9017  0.1499  0.4728  0.9903
+
+CELL 76 OUTPUT 8
+
+Validation complete.
+
+
+CELL 77 OUTPUT 0
+<Figure size 800x500 with 1 Axes>
+
+CELL 77 OUTPUT 1
+<Figure size 800x500 with 1 Axes>
+
+CELL 77 OUTPUT 2
+<Figure size 800x500 with 1 Axes>
+
+CELL 77 OUTPUT 3
+<Figure size 800x500 with 1 Axes>
+
+CELL 77 OUTPUT 4
+<Figure size 800x500 with 1 Axes>
+
+CELL 77 OUTPUT 5
+<Figure size 800x500 with 1 Axes>
+
+CELL 77 OUTPUT 6
+<Figure size 800x500 with 1 Axes>
+
+CELL 77 OUTPUT 7
+<Figure size 800x500 with 1 Axes>
+
+CELL 77 OUTPUT 8
+<Figure size 800x500 with 1 Axes>
+
+CELL 77 OUTPUT 9
+<Figure size 800x500 with 1 Axes>
+
+CELL 77 OUTPUT 10
+All 10 corrected graphs saved.
+
+
+CELL 78 OUTPUT 0
+               Model      Corruption  Number_of_Conditions  Min_Accuracy  \
+0  MobileNetV3-Small      Brightness                     4        0.8280   
+1  MobileNetV3-Small   Gaussian Blur                     4        0.5040   
+2  MobileNetV3-Small  Gaussian Noise                     4        0.5800   
+3  MobileNetV3-Small            JPEG                     4        0.7703   
+4  MobileNetV3-Small      Resolution                     3        0.6260   
+5           ResNet18      Brightness                     4        0.8020   
+6           ResNet18   Gaussian Blur                     4        0.4980   
+7           ResNet18  Gaussian Noise                     4        0.6400   
+8           ResNet18            JPEG                     4        0.6637   
+9           ResNet18      Resolution                     3        0.5220   
+
+   Max_Accuracy  Min_F1  Max_F1  
+0        0.8580  0.8266  0.8594  
+1        0.8220  0.0159  0.8298  
+2        0.7900  0.6875  0.8168  
+3        0.8220  0.7781  0.8321  
+4        0.8260  0.4281  0.8392  
+5        0.8540  0.7785  0.8516  
+6        0.8160  0.0000  0.7974  
+7        0.8120  0.6000  0.8297  
+8        0.8327  0.5056  0.8348  
+9        0.8280  0.0913  0.8139  
+
+CELL 78 OUTPUT 1
+               Model  count    mean     std     min     max
+0  MobileNetV3-Small     20  0.9302  0.0581  0.7287  0.9957
+1           ResNet18     20  0.9017  0.1499  0.4728  0.9903
+
+CELL 78 OUTPUT 2
+Saved:
+robustness_summary.csv
+explanation_consistency_summary.csv
+
+
+CELL 79 OUTPUT 0
+Device: cpu
+Dataset: /home/student/Downloads/rvf10k
+Class mapping: {'fake': 0, 'real': 1}
+Training-source images: 7000
+Training images: 5950
+Validation images: 1050
+Trainable parameters: 1,236,513 / 1,518,881
+Loaded existing fine-tuned checkpoint.
+
+
+CELL 79 OUTPUT 1
+Epoch 1/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 79 OUTPUT 2
+
+Epoch 1/10 | Train loss 0.3257, acc 0.8629 | Val loss 0.3249, acc 0.8600 | Time 2.2 min
+Saved new best checkpoint: MobileNetV3_Small_extended_best.pth
+
+
+CELL 79 OUTPUT 3
+Epoch 2/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 79 OUTPUT 4
+
+Epoch 2/10 | Train loss 0.3219, acc 0.8588 | Val loss 0.3130, acc 0.8648 | Time 1.0 min
+Saved new best checkpoint: MobileNetV3_Small_extended_best.pth
+
+
+CELL 79 OUTPUT 5
+Epoch 3/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 79 OUTPUT 6
+
+Epoch 3/10 | Train loss 0.3094, acc 0.8728 | Val loss 0.3056, acc 0.8743 | Time 0.9 min
+Saved new best checkpoint: MobileNetV3_Small_extended_best.pth
+
+
+CELL 79 OUTPUT 7
+Epoch 4/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 79 OUTPUT 8
+
+Epoch 4/10 | Train loss 0.3106, acc 0.8696 | Val loss 0.3036, acc 0.8695 | Time 1.1 min
+Saved new best checkpoint: MobileNetV3_Small_extended_best.pth
+
+
+CELL 79 OUTPUT 9
+Epoch 5/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 79 OUTPUT 10
+
+Epoch 5/10 | Train loss 0.3058, acc 0.8676 | Val loss 0.2985, acc 0.8819 | Time 0.9 min
+Saved new best checkpoint: MobileNetV3_Small_extended_best.pth
+
+
+CELL 79 OUTPUT 11
+Epoch 6/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 79 OUTPUT 12
+
+Epoch 6/10 | Train loss 0.3004, acc 0.8745 | Val loss 0.2948, acc 0.8810 | Time 1.0 min
+Saved new best checkpoint: MobileNetV3_Small_extended_best.pth
+
+
+CELL 79 OUTPUT 13
+Epoch 7/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 79 OUTPUT 14
+
+Epoch 7/10 | Train loss 0.2940, acc 0.8773 | Val loss 0.2876, acc 0.8790 | Time 1.1 min
+Saved new best checkpoint: MobileNetV3_Small_extended_best.pth
+
+
+CELL 79 OUTPUT 15
+Epoch 8/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 79 OUTPUT 16
+
+Epoch 8/10 | Train loss 0.2932, acc 0.8741 | Val loss 0.2863, acc 0.8857 | Time 0.9 min
+Saved new best checkpoint: MobileNetV3_Small_extended_best.pth
+
+
+CELL 79 OUTPUT 17
+Epoch 9/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 79 OUTPUT 18
+
+Epoch 9/10 | Train loss 0.2828, acc 0.8803 | Val loss 0.2882, acc 0.8810 | Time 1.1 min
+No validation-loss improvement.
+
+
+CELL 79 OUTPUT 19
+Epoch 10/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 79 OUTPUT 20
+
+Epoch 10/10 | Train loss 0.2725, acc 0.8909 | Val loss 0.2786, acc 0.8886 | Time 0.9 min
+Saved new best checkpoint: MobileNetV3_Small_extended_best.pth
+
+Training complete.
+Best validation loss: 0.27858
+Checkpoint: /home/student/deepfake_env/MobileNetV3_Small_extended_best.pth
+History: /home/student/deepfake_env/MobileNetV3_Small_extended_history.csv
+
+
+CELL 80 OUTPUT 0
+Held-out images: 3000
+Accuracy : 0.8563
+Precision: 0.8407
+Recall   : 0.8793
+F1-score : 0.8596
+ROC-AUC  : 0.9355
+
+Confusion matrix [real=0, fake=1]:
+[[1250  250]
+ [ 181 1319]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+        Real       0.87      0.83      0.85      1500
+        Fake       0.84      0.88      0.86      1500
+
+    accuracy                           0.86      3000
+   macro avg       0.86      0.86      0.86      3000
+weighted avg       0.86      0.86      0.86      3000
+
+
+
+CELL 81 OUTPUT 0
+Loaded: ResNet18_FT_best.pth
+Training images: 5950
+Validation images: 1050
+Trainable parameters: 8394241
+
+
+CELL 81 OUTPUT 1
+Epoch 1/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 81 OUTPUT 2
+
+Epoch 1: train loss=0.3321, acc=0.8608 | val loss=0.3312, acc=0.8562 | time=3.9 min
+Saved best checkpoint: ResNet18_extended_best.pth
+
+
+CELL 81 OUTPUT 3
+Epoch 2/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 81 OUTPUT 4
+
+Epoch 2: train loss=0.2903, acc=0.8802 | val loss=0.3121, acc=0.8695 | time=4.3 min
+Saved best checkpoint: ResNet18_extended_best.pth
+
+
+CELL 81 OUTPUT 5
+Epoch 3/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 81 OUTPUT 6
+
+Epoch 3: train loss=0.2626, acc=0.8923 | val loss=0.2978, acc=0.8781 | time=3.7 min
+Saved best checkpoint: ResNet18_extended_best.pth
+
+
+CELL 81 OUTPUT 7
+Epoch 4/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 81 OUTPUT 8
+
+Epoch 4: train loss=0.2387, acc=0.9087 | val loss=0.2778, acc=0.8848 | time=4.2 min
+Saved best checkpoint: ResNet18_extended_best.pth
+
+
+CELL 81 OUTPUT 9
+Epoch 5/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 81 OUTPUT 10
+
+Epoch 5: train loss=0.2177, acc=0.9151 | val loss=0.2700, acc=0.8867 | time=4.3 min
+Saved best checkpoint: ResNet18_extended_best.pth
+
+
+CELL 81 OUTPUT 11
+Epoch 6/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 81 OUTPUT 12
+
+Epoch 6: train loss=0.1957, acc=0.9261 | val loss=0.2574, acc=0.8971 | time=4.1 min
+Saved best checkpoint: ResNet18_extended_best.pth
+
+
+CELL 81 OUTPUT 13
+Epoch 7/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 81 OUTPUT 14
+
+Epoch 7: train loss=0.1819, acc=0.9343 | val loss=0.2463, acc=0.9000 | time=4.3 min
+Saved best checkpoint: ResNet18_extended_best.pth
+
+
+CELL 81 OUTPUT 15
+Epoch 8/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 81 OUTPUT 16
+
+Epoch 8: train loss=0.1659, acc=0.9375 | val loss=0.2396, acc=0.9048 | time=3.6 min
+Saved best checkpoint: ResNet18_extended_best.pth
+
+
+CELL 81 OUTPUT 17
+Epoch 9/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 81 OUTPUT 18
+
+Epoch 9: train loss=0.1485, acc=0.9477 | val loss=0.2423, acc=0.9029 | time=3.6 min
+No validation-loss improvement.
+
+
+CELL 81 OUTPUT 19
+Epoch 10/10:   0%|          | 0/186 [00:00<?, ?it/s]
+
+CELL 81 OUTPUT 20
+
+Epoch 10: train loss=0.1385, acc=0.9476 | val loss=0.2389, acc=0.9124 | time=3.6 min
+Saved best checkpoint: ResNet18_extended_best.pth
+
+ResNet18 fine-tuning complete.
+Best validation loss: 0.23889
+Checkpoint: /home/student/deepfake_env/ResNet18_extended_best.pth
+History: /home/student/deepfake_env/ResNet18_extended_history.csv
+

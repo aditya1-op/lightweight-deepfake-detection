@@ -1,0 +1,4 @@
+model,stage,accuracy,roc_auc,evaluation_images,source
+MobileNetV3-Small,earlier fine-tuned,0.8313,,3000,supplied report
+ResNet18,earlier fine-tuned,0.8387,,3000,supplied report
+MobileNetV3-Small,extended fine-tuned,0.8563,0.9355,3000,saved notebook output

@@ -1,0 +1,11 @@
+# Inferred dependencies, not a verified training environment lockfile.
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+matplotlib
+Pillow
+tqdm
+grad-cam
+jupyterlab
