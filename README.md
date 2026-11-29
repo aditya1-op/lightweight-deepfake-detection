@@ -4,6 +4,10 @@
 
 A group research project evaluating real-versus-synthetic facial-image classification on RVF10K. The study compares classification performance, computational cost and sensitivity to image degradation, with gradient-based visual explanations.
 
+## Manuscript
+
+[Read the full research manuscript (PDF)](paper/Robust_Deepfake_Detection.pdf)
+
 ## Recorded results
 
 | Model | Training stage | Held-out accuracy | ROC-AUC |
@@ -75,4 +79,4 @@ Aditya Shenoy B, Rudransh Kapoor and Srijan Chauhan; supervising/corresponding a
 
 This study covers static real-versus-synthetic faces within the evaluated dataset. It does not establish generalization to unseen generators, video deepfakes or production forensic use. Strong blur substantially reduces fake-image recall. Grad-CAM provides diagnostic visualizations, not proof that predictions are correct.
 
-The work is presented as a research project/manuscript; journal publication is not asserted. Submitted PDFs contain review/submission overlays and are not redistributed here. Dataset and third-party software retain their respective terms; no new license is applied to the group's work without agreement.
+The work is presented as a research project/manuscript; journal publication is not asserted. The clean manuscript is included in `paper/`. Dataset and third-party software retain their respective terms; no new license is applied to the group's work without agreement.
